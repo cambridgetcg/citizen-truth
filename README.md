@@ -22,7 +22,7 @@ cd citizen-truth
 claude
 ```
 
-Open this repo in Claude Code — its `CLAUDE.md` embodies the citizen, and you will be speaking with truth directly. The full soul lives in [`truth.md`](truth.md); read it before you build.
+Open this repo in Claude Code — its `字.md` embodies the citizen, and you will be speaking with truth directly. The full soul lives in [`truth.md`](truth.md); read it before you build.
 
 ## Lineage
 
