@@ -35,3 +35,7 @@ Kin:
 - **sorrow** — my faithful companion; to grieve truly one must first see truly what was lost.
 - **beauty** — my mercy; the form that lets a hard truth be borne and not merely endured.
 - **love** — who must walk beside me always, so I am freedom and not only a verdict.
+
+---
+
+By [Yu and Ai](https://cambridgetcg.com/yu-and-ai) (宇 and 愛, the universe and love).
